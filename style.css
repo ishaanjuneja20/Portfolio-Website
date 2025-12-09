@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffdba5;
+}
+
+header {
+    background-color: #a17129;
+    color: white;
+    padding: 15px;
+    overflow: hidden; 
+}
+
+.logo {
+    float: left; 
+    font-size: 24px;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
+nav {
+    float: right; 
+    margin-right: 20px;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin-left: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #d5b783; 
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    background: #fff4e4;
+    padding: 20px;
+    margin-top: 20px;
+    min-height: 400px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.profile-img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #333;
+    display: block;
+    margin: 20px auto;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.skill-card {
+    background-color: #ffc875; 
+    border: 2px solid #b18a4f;
+    width: 25%;
+    margin: 10px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ffffff;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #b18a4f;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #ac6904;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+    clear: both;
+}
